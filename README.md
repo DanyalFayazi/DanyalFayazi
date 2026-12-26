@@ -12,9 +12,9 @@ AI Master's student at the **University of Passau** (Germany) with 20 months of 
 
 | Project | Domain & Stack | Highlights |
 | :--- | :--- | :--- |
-| [**`chronolint`**](https://github.com/DanyalFayazi/chronolint) ([PyPI](https://pypi.org/project/chronolint/)) | Static Analysis · `Python AST` · `sqlglot` · `dbt` · `SARIF` | Published CLI (`pip install chronolint`) detecting temporal & target data leakage across SQL and Python pipelines (14 rules, embedded SQL scanning, 100% F1 on 40-case suite, ~1.8 ms/file). |
-| [**`german-grid-forecast`**](https://github.com/DanyalFayazi/german-grid-forecast) | Energy Analytics · `DuckDB` · `LightGBM` · `PyTorch` · `FastAPI` · `Docker` | Day-ahead German electricity price forecasting (EPEX SPOT DE-LU, 3 yrs SMARD + Open-Meteo), CQR P10-P90 calibration, SHAP, PSI/KS drift checks, and LP battery arbitrage ROI (€300.1k/yr). |
-| [**`sugarcane-cutting-point-cv`**](https://github.com/DanyalFayazi/sugarcane-cutting-point-cv) | Edge Computer Vision · `OpenCV` · `PyTorch` · `torch.export` · `Kalman Filter` | Night-time sugarcane stalk cutting-point detection (351k-param CNN with Spatial Soft-Argmax, 0.34 cm vertical MAE, 0.859 IoU, 7.8 ms single-frame CPU latency, 50% blade jitter reduction). |
+| [**`chronolint`**](https://github.com/DanyalFayazi/chronolint) ([PyPI](https://pypi.org/project/chronolint/)) | Static Analysis · `Python AST` · `sqlglot` · `dbt` · `SARIF` | Published CLI (`pip install chronolint`) detecting temporal & target data leakage across SQL and Python pipelines (14 rules, embedded SQL scanning, 40-case validation suite, ~1.8 ms/file). |
+| [**`german-grid-forecast`**](https://github.com/DanyalFayazi/german-grid-forecast) | Energy Analytics · `DuckDB` · `LightGBM` · `PyTorch` · `FastAPI` · `Docker` | Day-ahead German electricity price forecasting (EPEX SPOT DE-LU, 3 yrs SMARD + Open-Meteo), calibrated P10-P90 intervals, SHAP, drift checks, and battery arbitrage simulation. |
+| [**`sugarcane-cutting-point-cv`**](https://github.com/DanyalFayazi/sugarcane-cutting-point-cv) | Edge Computer Vision · `OpenCV` · `PyTorch` · `Kalman Filter` | Night-time sugarcane cutting-point detection & blade-height control (public synthetic benchmark: 0.34 cm vertical MAE, 0.86 IoU, 7.8 ms CPU latency, -50% jitter; field footage proprietary). |
 
 ---
 
